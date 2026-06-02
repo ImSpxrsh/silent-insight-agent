@@ -15,6 +15,8 @@ const STREAM: Ev[] = [
   { t: "14:05:02", app: "VS Code",   title: "velvt/agent.swift",        cat: "FOCUS_WORK" },
   { t: "14:05:24", app: "Stack Overflow", title: "Tab: D",               cat: "REFERENCE" },
   { t: "14:05:48", app: "VS Code",   title: "velvt/agent.swift",        cat: "FOCUS_WORK" },
+  { t: "14:06:11", app: "Discord",   title: "Tab: A",                    cat: "COMMUNICATION" },
+  
 ];
 
 const CAT_COLOR: Record<string, string> = {

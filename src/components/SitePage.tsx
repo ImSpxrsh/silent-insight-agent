@@ -10,7 +10,7 @@ type SitePageProps = {
   subtitle?: string;
   children: React.ReactNode;
 };
-
+h
 export function SitePage({ tag, title, subtitle, children }: SitePageProps) {
   return (
     <div className="min-h-screen bg-background text-foreground">
